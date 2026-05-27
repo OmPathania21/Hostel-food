@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hostel Mess Menu - H4 & H18</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Hostel Mess Planner</h1>
+    <p>H4 and H18 weekly menu explorer</p>
+  </header>
+
+  <main class="app-shell">
+    <section id="homeView" class="view active">
+      <div class="hero">
+        <h2>Choose what you want to check</h2>
+        <p>Select a hostel and drill down by day, meal, and dish category.</p>
+      </div>
+
+      <div class="card-grid two">
+        <button class="big-card" id="startBrowseBtn">
+          <span class="tag">Menu Browser</span>
+          <h3>Open Hostel Menu</h3>
+          <p>Step by step selection: hostel -> day -> meal -> details.</p>
+        </button>
+
+        <button class="big-card compare" id="openCompareBtn">
+          <span class="tag">Quick View</span>
+          <h3>Compare H4 vs H18</h3>
+          <p>See both hostels side by side for the same day and meal.</p>
+        </button>
+      </div>
+    </section>
+
+    <section id="browserView" class="view">
+      <div class="steps">
+        <article class="step-card">
+          <h3>1. Hostel Selection</h3>
+          <div id="hostelOptions" class="chips"></div>
+        </article>
+
+        <article class="step-card">
+          <h3>2. Day Selection</h3>
+          <div id="dayOptions" class="chips"></div>
+        </article>
+
+        <article class="step-card">
+          <h3>3. Meal Time</h3>
+          <div id="mealOptions" class="chips"></div>
+        </article>
+      </div>
+
+      <article class="detail-card">
+        <h3>4. Food Details</h3>
+        <p id="selectionSummary" class="summary"></p>
+        <div id="menuDetails" class="detail-grid"></div>
+      </article>
+
+      <div class="actions">
+        <button class="ghost" id="backHomeBtn">Back to Home</button>
+        <button class="ghost" id="goCompareBtn">Go to Comparison</button>
+      </div>
+    </section>
+
+    <section id="compareView" class="view">
+      <div class="compare-controls">
+        <article class="step-card">
+          <h3>Compare by Day</h3>
+          <div id="compareDayOptions" class="chips"></div>
+        </article>
+
+        <article class="step-card">
+          <h3>Compare by Meal Time</h3>
+          <div id="compareMealOptions" class="chips"></div>
+        </article>
+      </div>
+
+      <div class="compare-grid">
+        <article class="compare-card">
+          <h3>H4 Hostel</h3>
+          <div id="h4Compare" class="detail-grid"></div>
+        </article>
+
+        <article class="compare-card">
+          <h3>H18 Hostel</h3>
+          <div id="h18Compare" class="detail-grid"></div>
+        </article>
+      </div>
+
+      <div class="actions">
+        <button class="ghost" id="backHomeFromCompareBtn">Back to Home</button>
+        <button class="ghost" id="browseFromCompareBtn">Open Menu Browser</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
