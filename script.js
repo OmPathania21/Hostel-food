@@ -626,7 +626,7 @@ const menuData = {
 const knownExtras = {
   H4: {
     Wednesday: { Dinner: "Chicken Lucknow Biryani" },
-    Sunday: { Dinner: "Chicken Dum Biryani" }
+    Sunday: { Dinner: "Chicken Qeema Biryani" }
   }
 };
 
